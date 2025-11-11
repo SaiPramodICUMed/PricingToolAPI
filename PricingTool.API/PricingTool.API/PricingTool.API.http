@@ -1,0 +1,6 @@
+@PricingTool.API_HostAddress = http://localhost:5011
+
+GET {{PricingTool.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
